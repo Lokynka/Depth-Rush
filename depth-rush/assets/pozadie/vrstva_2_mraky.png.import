@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8dbeh524ka1v"
-path="res://.godot/imported/Sub_01.png-87c1dad312b65258474d680f3bcd1348.ctex"
+uid="uid://li7i4gpdi0v7"
+path="res://.godot/imported/vrstva_2_mraky.png-ee9a8dfa9826826f0ba526078a9f6191.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Aqualand/Sub_01.png"
-dest_files=["res://.godot/imported/Sub_01.png-87c1dad312b65258474d680f3bcd1348.ctex"]
+source_file="res://assets/pozadie/vrstva_2_mraky.png"
+dest_files=["res://.godot/imported/vrstva_2_mraky.png-ee9a8dfa9826826f0ba526078a9f6191.ctex"]
 
 [params]
 

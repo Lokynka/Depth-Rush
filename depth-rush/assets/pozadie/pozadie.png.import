@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj6nrk7gesuj"
-path="res://.godot/imported/poklad_16.png-331cd84e09e5faa39f2f018d1aa8c6cc.ctex"
+uid="uid://cojryujqorjee"
+path="res://.godot/imported/pozadie.png-3ec6e130decc8cd2068cf789efc6ecfe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/poklad/poklad_16.png"
-dest_files=["res://.godot/imported/poklad_16.png-331cd84e09e5faa39f2f018d1aa8c6cc.ctex"]
+source_file="res://assets/pozadie/pozadie.png"
+dest_files=["res://.godot/imported/pozadie.png-3ec6e130decc8cd2068cf789efc6ecfe.ctex"]
 
 [params]
 

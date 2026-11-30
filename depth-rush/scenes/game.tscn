@@ -4,13 +4,48 @@
 [ext_resource type="PackedScene" uid="uid://txbcy3g6oavv" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="PackedScene" uid="uid://y6rnl6w3dx86" path="res://scenes/mine_spawner.tscn" id="1_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://c2s03jy50gese" path="res://scenes/treasure_spawner.tscn" id="2_p57ef"]
-[ext_resource type="PackedScene" uid="uid://bmsuef07hafhk" path="res://scenes/game_over.tscn" id="2_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://bqk7yqxd6ktwr" path="res://scenes/game_over.tscn" id="2_u5sy4"]
+[ext_resource type="Texture2D" uid="uid://cxag18hbq6oj8" path="res://assets/pozadie/vrstva_1_more.png" id="2_vtaks"]
+[ext_resource type="Texture2D" uid="uid://li7i4gpdi0v7" path="res://assets/pozadie/vrstva_2_mraky.png" id="3_kvpfn"]
 [ext_resource type="PackedScene" uid="uid://cyrfnt35uho3j" path="res://scenes/hud.tscn" id="3_lnu2h"]
+[ext_resource type="Texture2D" uid="uid://drenu6l1lcgs8" path="res://assets/pozadie/vrstva_3_skaly.png" id="4_dinhu"]
+[ext_resource type="Texture2D" uid="uid://dodumh50jtwlb" path="res://assets/pozadie/vrstva_4_dno.png" id="5_kvuet"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dtglo"]
 
 [node name="Game" type="Node2D" unique_id=1017686189]
 script = ExtResource("1_iywne")
+
+[node name="Pozadie" type="Sprite2D" parent="." unique_id=133389453]
+z_index = -10
+
+[node name="More" type="Sprite2D" parent="Pozadie" unique_id=810479893]
+texture = ExtResource("2_vtaks")
+centered = false
+
+[node name="Mraky" type="Parallax2D" parent="Pozadie" unique_id=805869699]
+repeat_size = Vector2(320, 0)
+autoscroll = Vector2(-4, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Pozadie/Mraky" unique_id=116891266]
+texture = ExtResource("3_kvpfn")
+centered = false
+
+[node name="Skaly" type="Parallax2D" parent="Pozadie" unique_id=1393363475]
+repeat_size = Vector2(320, 0)
+autoscroll = Vector2(-10, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Pozadie/Skaly" unique_id=1593554418]
+texture = ExtResource("4_dinhu")
+centered = false
+
+[node name="Dno" type="Parallax2D" parent="Pozadie" unique_id=2015234809]
+repeat_size = Vector2(320, 0)
+autoscroll = Vector2(-30, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Pozadie/Dno" unique_id=1279720253]
+texture = ExtResource("5_kvuet")
+centered = false
 
 [node name="TreasureSpawner" parent="." unique_id=1994625459 instance=ExtResource("2_p57ef")]
 
