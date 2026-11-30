@@ -36,23 +36,24 @@ animations = [{
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 5.0
+"speed": 6.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovi2x"]
-size = Vector2(41, 23)
+size = Vector2(52, 12)
 
 [node name="Ship" type="Area2D" unique_id=1260082395]
-position = Vector2(0, -10)
 script = ExtResource("1_2gnfn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1203824056]
+position = Vector2(0, -9)
 sprite_frames = SubResource("SpriteFrames_ovi2x")
 animation = &"idle"
 autoplay = "idle"
+frame_progress = 0.7007768
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1532993509]
-position = Vector2(0.5, 1.5)
+position = Vector2(0, -3)
 shape = SubResource("RectangleShape2D_ovi2x")
 
 [node name="BombTimer" type="Timer" parent="." unique_id=1318619267]

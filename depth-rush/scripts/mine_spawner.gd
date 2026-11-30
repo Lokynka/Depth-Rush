@@ -1,9 +1,9 @@
 extends Node2D
 
 @export var mine_scene: PackedScene
-@export var spawn_x := 170.0	#vpravo za okrajom obrazovky
-@export var min_y := -100.0		#najvyššie (pod hladinou)
-@export var max_y := 10.0		#najnižšie (nad dnom)
+@export var spawn_x := 340.0	#vpravo za okrajom obrazovky
+@export var min_y := 75.0		#najvyššie (pod hladinou)
+@export var max_y := 160.0		#najnižšie (nad dnom)
 
 func _ready() -> void:
 	$Timer.timeout.connect(_spawn_mine)

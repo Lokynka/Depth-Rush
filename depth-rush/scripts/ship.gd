@@ -1,10 +1,10 @@
 extends Area2D
 
 @export var speed := 40.0           # rýchlosť lode
-@export var waterline_y := 45.0     # výška hladiny
+@export var waterline_y := 60.0     # výška hladiny
 @export var min_wait := 2.0         # ako dlho čaká mimo obrazovky (od-do)
 @export var max_wait := 5.0
-@export var bomb_scene: PackedScene # sem neskôr Lukáš priradí bombu
+@export var bomb_scene: PackedScene # sem neskôr bomba
 @export var bomb_interval := 1.5    # ako často zhadzuje bomby
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
