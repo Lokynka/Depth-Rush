@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cyrfnt35uho3j" path="res://scenes/hud.tscn" id="3_lnu2h"]
 [ext_resource type="Texture2D" uid="uid://drenu6l1lcgs8" path="res://assets/pozadie/vrstva_3_skaly.png" id="4_dinhu"]
 [ext_resource type="Texture2D" uid="uid://dodumh50jtwlb" path="res://assets/pozadie/vrstva_4_dno.png" id="5_kvuet"]
+[ext_resource type="PackedScene" uid="uid://cjw0jupe5x1ou" path="res://scenes/ship.tscn" id="11_kvpfn"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dtglo"]
 
@@ -70,3 +71,5 @@ position = Vector2(160, 170)
 shape = SubResource("WorldBoundaryShape2D_dtglo")
 
 [node name="HUD" parent="." unique_id=108597712 instance=ExtResource("3_lnu2h")]
+
+[node name="Ship" parent="." unique_id=1260082395 instance=ExtResource("11_kvpfn")]
