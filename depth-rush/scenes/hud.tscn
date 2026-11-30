@@ -60,10 +60,10 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_ahhtf")
 show_percentage = false
 
 [node name="PokladyLabel" type="Label" parent="." unique_id=635033919]
-offset_left = 8.0
-offset_top = 14.0
-offset_right = 48.0
-offset_bottom = 37.0
+offset_left = 200.0
+offset_top = 4.0
+offset_right = 261.0
+offset_bottom = 27.0
 text = "Poklady: 0/5"
 
 [node name="SkoreLabel" type="Label" parent="." unique_id=537894369]

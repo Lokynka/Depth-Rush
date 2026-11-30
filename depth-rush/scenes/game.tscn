@@ -51,9 +51,6 @@ centered = false
 [node name="TreasureSpawner" parent="." unique_id=1994625459 instance=ExtResource("2_p57ef")]
 
 [node name="MineSpawner" parent="." unique_id=1038386767 instance=ExtResource("1_yqjtg")]
-spawn_x = 340.0
-min_y = 75.0
-max_y = 160.0
 
 [node name="Player" parent="." unique_id=141420738 instance=ExtResource("1_uwrxv")]
 position = Vector2(60, 100)
