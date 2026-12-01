@@ -65,9 +65,9 @@ func _update_animation(dir: Vector2, delta: float) -> void:
 	if dir.x != 0:
 		sprite.flip_h = dir.x < 0
 		
-	var tilt := velocity.y / max_speed * 0.25	#zrychľovanie vrtule pri väčšej akcelerácii
+	var tilt := velocity.y / max_speed * 0.25	#Vypočíta uhol naklonenia nosa ponorky
 	
-	if sprite.flip_h:			#jemné naklonenie pri stúpaní a klesaní
+	if sprite.flip_h:			#Ak je ponorka otočená doľava, obráti znamienko naklonenia
 		tilt = -tilt
 	sprite.rotation = lerp(sprite.rotation, tilt, 8.0 * delta)
 
