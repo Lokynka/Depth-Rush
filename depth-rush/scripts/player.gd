@@ -4,8 +4,8 @@ extends CharacterBody2D
 @export var max_x := 120.0
 @export var max_speed := 90.0
 @export var acceleration := 250.0
-@export var friction := 150.0		#zotrvačnosť
-@export var surface_y := 60.0		#výška hladiny
+@export var friction := 150.0		#ZOTRVACNOST
+@export var surface_y := 60.0		#VYSKA HLADINY
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -17,7 +17,7 @@ signal kyslik_zmeneny(value: float, max_value: float)
 
 var kyslik := 0.0
 var dead := false
-#stit
+#STIT
 signal stit_zmeneny(aktivny: bool, hodnota:float)
 
 @export var stit_trvanie := 2.0
@@ -35,7 +35,7 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down")
 
-	#plynulé zrýchľovanie a dobiehanie
+	#ZRYCHLOVANIE A DOBIEHANIE
 	if dir != Vector2.ZERO:
 		velocity = velocity.move_toward(dir * max_speed, acceleration * delta)
 	else:
@@ -45,7 +45,7 @@ func _physics_process(delta: float) -> void:
 	
 	global_position.x = clamp(global_position.x, min_x, max_x)
 	
-	#limity 
+	#LIMITY 
 	if global_position.y < surface_y:
 		global_position.y = surface_y
 		velocity.y = max(velocity.y, 0.0)
@@ -61,11 +61,10 @@ func _update_animation(dir: Vector2, delta: float) -> void:
 		sprite.play("move")
 	else:
 		sprite.play("idle")
-	#otočenie podľa smeru 
 	if dir.x != 0:
 		sprite.flip_h = dir.x < 0
 		
-	var tilt := velocity.y / max_speed * 0.25	#Vypočíta uhol naklonenia nosa ponorky
+	var tilt := velocity.y / max_speed * 0.25	#UHOL NAKLONENIA
 	
 	if sprite.flip_h:			#Ak je ponorka otočená doľava, obráti znamienko naklonenia
 		tilt = -tilt
@@ -126,7 +125,5 @@ func _update_stit(delta: float) -> void:
 	
 func hit() -> void:
 	if stit_aktivny:
-		stit_sprite.modulate = Color(2,2,2)
-		create_tween().tween_property(stit_sprite, "modulate", Color.WHITE, 0.25)
 		return
 	die()

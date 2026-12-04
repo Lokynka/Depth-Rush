@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cpre3dp20v2ox" path="res://scripts/ship.gd" id="1_2gnfn"]
 [ext_resource type="Texture2D" uid="uid://bnns2gjtw0t5r" path="res://assets/lod/lod.png" id="1_q631a"]
+[ext_resource type="PackedScene" uid="uid://dirim5e4ykx3a" path="res://scenes/bomby.tscn" id="2_4tobq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2gnfn"]
 atlas = ExtResource("1_q631a")
@@ -44,6 +45,7 @@ size = Vector2(52, 12)
 
 [node name="Ship" type="Area2D" unique_id=1260082395]
 script = ExtResource("1_2gnfn")
+bomb_scene = ExtResource("2_4tobq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1203824056]
 position = Vector2(0, -9)
@@ -55,5 +57,3 @@ frame_progress = 0.7007768
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1532993509]
 position = Vector2(0, -3)
 shape = SubResource("RectangleShape2D_ovi2x")
-
-[node name="BombTimer" type="Timer" parent="." unique_id=1318619267]

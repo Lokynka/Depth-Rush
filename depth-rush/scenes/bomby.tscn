@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://dirim5e4ykx3a"]
+
+[ext_resource type="Script" uid="uid://3pykoe16iuv3" path="res://scripts/bomb.gd" id="1_0ftc3"]
+[ext_resource type="Texture2D" uid="uid://b43hb7gvng0fm" path="res://assets/bomby/bomba.png" id="1_xnvs7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ftc3"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpmng"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khebg"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nq51"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q32uk"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8upb"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(80, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ep0lp"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5iti"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eupvt"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6x7uf"]
+atlas = ExtResource("1_xnvs7")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ftc3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mpmng")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khebg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nq51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q32uk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8upb")
+}],
+"loop": 0,
+"name": &"explode",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ep0lp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5iti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eupvt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6x7uf")
+}],
+"loop": 1,
+"name": &"fall",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
+size = Vector2(8, 11)
+
+[node name="Bomby" type="Area2D" unique_id=1069708845]
+script = ExtResource("1_0ftc3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1166577391]
+sprite_frames = SubResource("SpriteFrames_u0ya7")
+animation = &"fall"
+autoplay = "fall"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1139199940]
+shape = SubResource("RectangleShape2D_u0ya7")
